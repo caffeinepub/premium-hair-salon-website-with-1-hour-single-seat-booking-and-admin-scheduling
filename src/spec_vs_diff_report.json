@@ -1,0 +1,27 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-07T05:55:44.651Z",
+  "summary": "REQ-10 is largely implemented: the header and footer brand labels, About page heading/body, and the HTML document title now use the new salon name via a centralized SALON_NAME constant. However, there is still at least one visible contact detail containing the old brand name (email domain), which conflicts with the “everywhere it appears in user-facing text” rename goal and the exception allowing contact updates when they explicitly contain the old name.",
+  "missing_requirements": [
+    {
+      "id": "REQ-10",
+      "requirement": "Replace “Luxe Salon” with “Lama Hair Salon” everywhere it appears in user-facing text across the public site.",
+      "reason": "A user-facing contact email still contains the old salon name (“luxesalon”) in the domain, so the rename is not complete everywhere the old brand appears.",
+      "evidence": [
+        "frontend/src/components/Footer.tsx (Email: hello@luxesalon.com)"
+      ]
+    }
+  ],
+  "hallucinated_features": [],
+  "confidence": 0.74,
+  "changed_files": [
+    "frontend-file-summaries.txt",
+    "frontend/index.html",
+    "frontend/src/components/Footer.tsx",
+    "frontend/src/components/Header.tsx",
+    "frontend/src/lib/branding.ts",
+    "frontend/src/pages/AboutPage.tsx",
+    "project_state.json"
+  ]
+}

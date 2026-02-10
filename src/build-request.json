@@ -1,0 +1,49 @@
+{
+  "kind": "build_request",
+  "title": "Rename salon branding to “Lama Hair Salon” across the public site",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-10",
+      "text": "Update the salon/shop name shown in the frontend UI from “Luxe Salon” to “Lama Hair Salon” everywhere it appears in user-facing text, including the header brand label, footer brand label, About page heading/body copy, and the browser tab/page title metadata.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "No I think you should name the shops lama hair salon"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Header brand label displays “Lama Hair Salon” (replacing “Luxe Salon”).",
+        "Footer brand label displays “Lama Hair Salon” (replacing “Luxe Salon”).",
+        "About page heading and any About page body text that mentions “Luxe Salon” are updated to “Lama Hair Salon”.",
+        "The HTML document <title> is updated to include “Lama Hair Salon” instead of a generic or mismatched title.",
+        "No other user-facing copy (e.g., services text, booking flow labels) is changed beyond replacing the salon name where it appears."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify files under frontend/src/components/ui (shadcn components are read-only).",
+    "Keep all user-facing text in English."
+  ],
+  "nonGoals": [
+    "Changing contact details (address, phone number, email) unless they explicitly contain the old salon name and are intended to be part of the branding rename.",
+    "Renaming or regenerating image assets (logo/hero/gallery) as part of this change."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

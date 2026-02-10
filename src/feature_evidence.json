@@ -1,0 +1,28 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-salon-shop-name-shown-in-the-frontend-ui-from-luxe-salon-to-lama-hair-salon-everywhere-it-appears-in-user-facing-text-including-the-header-brand-label-footer-brand-label-about-page-heading-body-copy-and-the-browser-tab-page-title-metadata",
+      "featureTitle": "Update the salon/shop name shown in the frontend UI from “Luxe Salon” to “Lama Hair Salon” everywhere it appears in user-facing text, including the header brand label, footer brand label, About page heading/body copy, and the browser tab/page title metadata.",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/components/Footer.tsx",
+        "frontend/src/components/Header.tsx",
+        "frontend/src/lib/branding.ts",
+        "frontend/src/pages/AboutPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

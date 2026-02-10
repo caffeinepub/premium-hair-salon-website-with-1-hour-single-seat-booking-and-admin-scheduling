@@ -1,0 +1,45 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Rename public branding to “Lama Hair Salon”",
+  "requirements": [
+    {
+      "id": "REQ-10",
+      "summary": "Replace all user-facing occurrences of “Luxe Salon” with “Lama Hair Salon” in header, footer, About page copy, and HTML document title without changing unrelated text.",
+      "acceptanceCriteria": [
+        "Header brand label displays “Lama Hair Salon” (replacing “Luxe Salon”).",
+        "Footer brand label displays “Lama Hair Salon” (replacing “Luxe Salon”).",
+        "About page heading and any About page body text that mentions “Luxe Salon” are updated to “Lama Hair Salon”.",
+        "The HTML document <title> is updated to include “Lama Hair Salon” instead of a generic or mismatched title.",
+        "No other user-facing copy (e.g., services text, booking flow labels) is changed beyond replacing the salon name where it appears."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/lib/branding.ts",
+          "operation": "create",
+          "description": "Add a single exported constant for the public-facing salon name (set to “Lama Hair Salon”) so header/footer/pages can reuse it consistently."
+        },
+        {
+          "path": "frontend/src/components/Header.tsx",
+          "operation": "modify",
+          "description": "Update the header brand label text from “Luxe Salon” to “Lama Hair Salon”, preferably by importing and using the shared salon-name constant from frontend/src/lib/branding.ts."
+        },
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "modify",
+          "description": "Update the footer brand label text from “Luxe Salon” to “Lama Hair Salon”, preferably by importing and using the shared salon-name constant from frontend/src/lib/branding.ts. Do not change contact details like the email address."
+        },
+        {
+          "path": "frontend/src/pages/AboutPage.tsx",
+          "operation": "modify",
+          "description": "Replace “Luxe Salon” with “Lama Hair Salon” in the About page heading and any About page body copy where the salon name appears, preferably by using the shared salon-name constant from frontend/src/lib/branding.ts. Keep all other About copy unchanged and in English."
+        },
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Update the HTML document <title> to include “Lama Hair Salon” (and remove/avoid a generic or mismatched title) while keeping the page language English."
+        }
+      ]
+    }
+  ]
+}
